@@ -1,0 +1,3 @@
+/home/lbugnon/miniconda3/envs/punch2/lib/python3.11/site-packages/torch/cuda/__init__.py:628: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+{'method': 'msat', 'device': 'cuda', 'mode': 'fp16', 'threads': 12, 'length': 250, 'batch_size': 16, 'batch': 2, 'time_s': 5.739, 'cpu_s': 5.918, 'msa_s': 0.9117, 'model_s': 4.828, 'peak_ram_gb': 1.093, 'peak_vram_gb': 10.547, 'msa_depth': 1489.5}

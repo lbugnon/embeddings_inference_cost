@@ -1,0 +1,1 @@
+{'method': 'esm2', 'device': 'cpu', 'mode': 'fp32', 'threads': 12, 'length': 500, 'batch_size': 128, 'batch': 2, 'time_s': 239.4, 'cpu_s': 2577.0, 'msa_s': 0.0, 'model_s': 239.4, 'peak_ram_gb': 9.88, 'peak_vram_gb': 0, 'msa_depth': ''}

@@ -1,0 +1,5 @@
+batch size 128 does not fit in memory, trying 64
+batch size 64 does not fit in memory, trying 32
+batch size 32 does not fit in memory, trying 16
+batch size 16 does not fit in memory, trying 8
+{'method': 'msat', 'device': 'cpu', 'mode': 'fp32', 'threads': 12, 'length': 750, 'batch_size': 8, 'batch': 0, 'time_s': 440.7, 'cpu_s': 4230.0, 'msa_s': 3.31, 'model_s': 437.4, 'peak_ram_gb': 31.306, 'peak_vram_gb': 0, 'msa_depth': 1976.5}

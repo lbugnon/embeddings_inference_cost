@@ -1,0 +1,1 @@
+{'method': 'onehot', 'device': 'cpu', 'mode': 'fp32', 'threads': 1, 'length': 250, 'batch_size': 128, 'batch': 2, 'time_s': 0.001552, 'cpu_s': 0.03056, 'msa_s': 0.0, 'model_s': 0.001552, 'peak_ram_gb': 0.04, 'peak_vram_gb': 0, 'msa_depth': ''}

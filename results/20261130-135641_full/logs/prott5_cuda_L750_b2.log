@@ -1,0 +1,4 @@
+You are using the default legacy behaviour of the <class 'transformers.models.t5.tokenization_t5.T5Tokenizer'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+/home/lbugnon/miniconda3/envs/punch2/lib/python3.11/site-packages/torch/cuda/__init__.py:628: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+{'method': 'prott5', 'device': 'cuda', 'mode': 'fp16', 'threads': 12, 'length': 750, 'batch_size': 64, 'batch': 2, 'time_s': 7.184, 'cpu_s': 7.217, 'msa_s': 0.0, 'model_s': 7.184, 'peak_ram_gb': 1.184, 'peak_vram_gb': 18.671, 'msa_depth': ''}

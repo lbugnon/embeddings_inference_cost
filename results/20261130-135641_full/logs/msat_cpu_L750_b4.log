@@ -1,0 +1,1 @@
+{'method': 'msat', 'device': 'cpu', 'mode': 'fp32', 'threads': 12, 'length': 750, 'batch_size': 8, 'batch': 4, 'time_s': 446.0, 'cpu_s': 4150.0, 'msa_s': 2.69, 'model_s': 443.4, 'peak_ram_gb': 31.189, 'peak_vram_gb': 0, 'msa_depth': 2898.0}
